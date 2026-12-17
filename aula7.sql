@@ -35,3 +35,5 @@ WHERE
  LOWER(first_name ||' '|| last_name) AS original_name,
  INITCAP(LOWER(first_name ||' '|| last_name))AS formatted_name
  FROM employees;
+
+ 
